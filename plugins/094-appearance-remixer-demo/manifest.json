@@ -1,0 +1,11 @@
+{
+  "manifestVersion": 5,
+  "id": "com.hehao.094.appearanceremixerpro",
+  "name": "Appearance Remixer Pro",
+  "version": "0.1.0",
+  "main": "index.html",
+  "host": {
+    "app": "IDSN",
+    "minVersion": "18.5"
+  }
+}
