@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <div class="eyebrow">APPEARANCE</div>
+        <h1>外观随机器 <span>Pro</span></h1>
+        <p>源对象 → 随机 / 复制 → 多选目标</p>
+      </div>
+      <button id="remix" class="icon-button" title="随机改变源对象外观">↻</button>
+    </header>
+
+    <section class="card">
+      <div class="section-title">当前源对象</div>
+      <div id="sourceStatus" class="status">未读取</div>
+      <button id="capture" class="primary">读取当前外观</button>
+    </section>
+
+    <section class="card">
+      <div class="section-title">复用到其他对象</div>
+      <p class="hint">先选中源对象读取外观，再选择多个目标对象。</p>
+      <button id="apply" class="primary">应用到当前选区</button>
+    </section>
+
+    <section class="card">
+      <div class="section-title">随机化</div>
+      <label><input id="randomFill" type="checkbox" checked /> 填充</label>
+      <label><input id="randomStroke" type="checkbox" checked /> 描边</label>
+      <label><input id="randomWeight" type="checkbox" checked /> 描边粗细</label>
+      <label><input id="randomOpacity" type="checkbox" checked /> 透明度</label>
+      <button id="remixApply" class="secondary">Remix 并应用到选区</button>
+    </section>
+
+    <footer id="message">选择一个对象开始。</footer>
+  </main>
+  <script src="index.js"></script>
+</body>
+</html>
